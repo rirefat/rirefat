@@ -12,13 +12,13 @@ These days I'm focused on where AI meets web development: using AI-assisted work
 
 <br>
 
-- 👀 &nbsp; I’m interested in **MERN Stack Development** & **Python Programming**.
-- 💼 &nbsp; I’m **good** in **Web Application Development** with React Js & Next JS💪.
-- 🤖 &nbsp; Exploring AI Integration, LLM-powered applications, AI Agents & Intelligent Automation to build smarter solutions.
-- 👯 &nbsp; Open to discuss & let's build something amazing together! 🚀
-- 📫 &nbsp; Email me: rirefat.official@gmail.com 
-- 👨‍💻 &nbsp; All of my projects are available at my [portfolio](https://rafiulrefat.vercel.app)
-- ☕ &nbsp; I believe a perfect cup of coffee can be the ultimate solution for stress. 
+- 🔭 &nbsp; My core stack is **MERN** and **Python**, and I choose tools based on the problem, not the trend.
+- 💼 &nbsp; I build production web applications with **React** and **Next.js**, with an emphasis on performance, maintainability, and clean architecture.
+- 🤖 &nbsp; Currently working on **LLM-powered applications**, **AI agents**, and **intelligent automation**: practical AI features that solve real problems.
+- 🤝 &nbsp; Open to conversations about interesting problems and meaningful collaborations.
+- 📫 &nbsp; Reach me at **rirefat.official@gmail.com**
+- 🗂️ &nbsp; Selected work and case studies: [portfolio](https://rafiulrefat.vercel.app)
+- ☕ &nbsp; Good coffee, in my experience, solves most problems and makes the rest easier to think about.
 <be>
 
 
