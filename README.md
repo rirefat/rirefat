@@ -4,9 +4,11 @@
 ## Hi there 👋, I'm Rafiul Islam Refat
 > ### Web Application Developer
 
-I’m a full-stack web application developer working with the MERN stack, and I love turning ideas into fast, clean, user-friendly products. Over the years, I’ve delivered almost a hundred projects for clients, and I’ve learned that great results come from clear communication as much as good code. I mostly build with React, Next.js, Node.js, JavaScript, and Python, and I like starting each project by understanding the goal, so the final product solves a real problem instead of just looking good.
+I'm a full-stack engineer with nearly a hundred shipped client projects behind me. I build web applications with React, Next.js, Node.js, JavaScript, and Python, and I've spent enough years in production to know that the stack matters far less than the problem it's solving.
 
-I’m always learning, and these days I’m exploring modern AI technologies, from AI-assisted development to building smarter features into web apps. I enjoy sharing what I pick up along the way and keeping up with where the industry is heading.
+I start every project by pinning down the goal: who it's for, what success looks like, and what's worth building first. That discipline, along with clear communication throughout, is what separates software that ships from software that gets used. I optimize for products that are fast, maintainable, and straightforward for people to use, and I make architecture decisions with the next two years in mind, not just the next sprint.
+
+These days I'm focused on where AI meets web development: using AI-assisted workflows to move faster without lowering the bar, and building practical intelligent features into real products rather than chasing hype. I write and share what I learn along the way.
 
 <br>
 
